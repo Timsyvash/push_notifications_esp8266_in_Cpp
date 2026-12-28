@@ -1,0 +1,15 @@
+# PlatformIO
+.pio/
+.vscode/.browse.VC.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+
+# Secrets
+include/secrets.h
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
